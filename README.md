@@ -1,6 +1,6 @@
 # Klasifikasi Berita Hoaks Indonesia: IndoBERT (frozen) + LSTM
 
-Kode pendamping naskah *Klasifikasi Berita Hoaks Bahasa Indonesia dengan LSTM di atas Embedding Kontekstual IndoBERT*
+Kode pendamping naskah *Klasifikasi Berita Hoaks Bahasa Indonesia dengan LSTM menggunakan Embedding Kontekstual IndoBERT*
 (CI2A 2027). Penulis: Ari Basuki, Harits Putra Junaidi, Andharini Dwi Cahyani (Universitas Trunodjoyo Madura).
 
 ## Ringkasan metode
