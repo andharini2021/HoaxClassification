@@ -41,9 +41,8 @@ jadi jalankan dari akar repositori (di Colab: ubah `BASE_PATH` pada sel pertama)
 | `baseline_lstm_scratch.csv` | LSTM tanpa BERT, seed 1-3 (akurasi uji 0,9671 / 0,9713 / 0,9724) | Dijalankan ulang oleh `src/baseline_lstm_scratch.py` (seed 1-3, CPU) dan disimpan di `baseline_lstm_scratch_rerun.csv`: akurasi uji 0,9707 / 0,9699 / 0,9696 (rata-rata 0,9701). Per seed tidak persis sama dengan CSV lama (0,9671 / 0,9713 / 0,9724; rata-rata 0,9703) karena skrip asli tidak tersimpan dan tokenisasi/panjang maks. ditebak ulang; rata-ratanya hampir sama. Angka di naskah memakai CSV lama |
 | `source_cue_analysis.txt` | Akurasi pohon keputusan dari panjang karakter 0,885; frekuensi kata per kelas | Skrip dijalankan; cocok dengan naskah |
 
-## Catatan kejujuran
-- **Tidak ada seed torch pada notebook 01.** Angka 0,9836 satu kali jalan tidak dijamin persis sama saat diulang;
-  naskah melaporkan sebaran lewat ablasi 10 seed (varian A = rancangan naskah).
+## Honest Review
+- Angka 0,9836 satu kali jalan tidak dijamin persis sama saat diulang; naskah melaporkan sebaran lewat ablasi 10 seed (varian A = rancangan naskah).
 - Pada notebook 01, sel pemuatan ulang model (sel 64, dalam komentar) memakai `dropout=0.5`, sedangkan konfigurasi terbaik memakai 0,3. Tidak berpengaruh saat evaluasi.
 - Split berstrata memakai `random_state=42` di semua skrip. Seed pada ablasi dan baseline hanya mengubah inisialisasi dan urutan batch.
 - Akurasi tinggi sebagian mencerminkan petunjuk sumber (panjang teks dan kata gaya sumber), bukan hanya isi hoaks; lihat `src/source_cue_analysis.py` dan bagian Keterbatasan naskah.
