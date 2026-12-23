@@ -1,0 +1,24 @@
+n train/val/test = 16742/3588/3588; hoax share (label=1) = 0.4924
+pohon keputusan, fitur tunggal = jumlah kata, max_depth=1: akurasi uji = 0.8272
+pohon keputusan, fitur tunggal = jumlah kata, max_depth=2: akurasi uji = 0.8601
+pohon keputusan, fitur tunggal = jumlah kata, max_depth=3: akurasi uji = 0.8601
+pohon keputusan, fitur tunggal = jumlah kata, max_depth=5: akurasi uji = 0.8648
+pohon keputusan, fitur tunggal = jumlah kata, max_depth=None: akurasi uji = 0.8626
+pohon keputusan, fitur tunggal = jumlah karakter, max_depth=1: akurasi uji = 0.8462
+pohon keputusan, fitur tunggal = jumlah karakter, max_depth=2: akurasi uji = 0.8852
+pohon keputusan, fitur tunggal = jumlah karakter, max_depth=3: akurasi uji = 0.8852
+pohon keputusan, fitur tunggal = jumlah karakter, max_depth=5: akurasi uji = 0.8857
+pohon keputusan, fitur tunggal = jumlah karakter, max_depth=None: akurasi uji = 0.8802
+
+proporsi dokumen yang memuat kata (batas kata, regex \b), hoax vs valid:
+  facebook   hoax  28.22%   valid   0.38%
+  yg         hoax   6.20%   valid   0.04%
+  utk        hoax   0.76%   valid   0.00%
+  arsip      hoax  10.24%   valid   0.08%
+  ujar       hoax   0.07%   valid  14.43%
+  kompas     hoax   0.32%   valid   0.71%
+  antara     hoax   2.61%   valid  12.88%
+  detik      hoax   2.81%   valid   0.41%
+  https      hoax   0.00%   valid   0.00%
+  hoaks      hoax   3.98%   valid   0.21%
+  hoax       hoax   0.53%   valid   0.06%
