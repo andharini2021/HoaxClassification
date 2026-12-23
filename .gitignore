@@ -1,0 +1,9 @@
+# Dataset tidak didistribusikan ulang; unduh dari Kaggle (lihat Dataset/README.md)
+Dataset/*.csv
+Dataset/*.pt
+Dataset/Saved_Model/
+Dataset/Eda/
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
